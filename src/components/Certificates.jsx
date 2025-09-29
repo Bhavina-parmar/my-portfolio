@@ -8,7 +8,7 @@ export default function Certificates() {
       title: "Smart Interviews Certificate",
       issuer: "Smart Interviews",
       date: "2024",
-      image: "/certificates/smart-interviews.jpg",
+      image: "/my-portfolio/certificates/smart-interviews.jpg",
       link: "https://smartinterviews.in/certificate/655efe1e",
       description: "Programming and Problem Solving"
     },
@@ -17,8 +17,8 @@ export default function Certificates() {
       title: "Outskill Certificate",
       issuer: "Outskill",
       date: "2024",
-      image: "/projects/certificate/Bhavina_Parmar_Certificate outskill.pdf",
-      link: "/projects/certificate/Bhavina_Parmar_Certificate outskill.pdf",
+      image: "/my-portfolio/projects/certificate/Bhavina_Parmar_Certificate outskill.pdf",
+      link: "/my-portfolio/projects/certificate/Bhavina_Parmar_Certificate outskill.pdf",
       description: "Professional Development Course"
     },
     {
@@ -26,8 +26,8 @@ export default function Certificates() {
       title: "NPTEL Certificate",
       issuer: "NPTEL",
       date: "2024",
-      image: "/projects/certificate/nptel certificate.pdf",
-      link: "/projects/certificate/nptel certificate.pdf",
+      image: "/my-portfolio/projects/certificate/nptel certificate.pdf",
+      link: "/my-portfolio/projects/certificate/nptel certificate.pdf",
       description: "Online Course Certification"
     }
   ];

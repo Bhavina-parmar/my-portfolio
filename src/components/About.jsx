@@ -56,7 +56,7 @@ export default function About() {
           
           <div className="about-image">
             <div className="image-container">
-              <img src="/profile.jpg" alt="Bhavina Parmar" />
+              <img src="/my-portfolio/profile.jpg" alt="Bhavina Parmar" />
               <div className="image-decoration"></div>
             </div>
             
