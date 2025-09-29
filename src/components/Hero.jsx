@@ -66,7 +66,7 @@ export default function Hero() {
         <div className="hero-visual">
           <div className="photo-container">
             <div className="hexagon-frame">
-              <img src="/profile.jpg" alt="Bhavina Parmar" className="profile-photo" />
+              <img src="/my-portfolio/profile.jpg" alt="Bhavina Parmar" className="profile-photo" />
             </div>
             <div className="tech-stack">
               <div className="tech-item">Python</div>

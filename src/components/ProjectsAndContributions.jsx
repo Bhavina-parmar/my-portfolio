@@ -9,7 +9,7 @@ export default function ProjectsAndContributions() {
       id: 1,
       title: "SmartShop - ML Recommendation System",
       description: "An intelligent e-commerce platform with machine learning-powered product recommendations. Features personalized shopping experience and smart product suggestions.",
-      image: "/smartshop_ss.jpg",
+      image: "/my-portfolio/smartshop_ss.jpg",
       technologies: ["Python", "Machine Learning", "Flask"],
       liveLink: "#",
       githubLink: "https://github.com/Bhavina-parmar/Smartshop",
@@ -19,7 +19,7 @@ export default function ProjectsAndContributions() {
       id: 2,
       title: "Personal Portfolio Website",
       description: "A modern, responsive portfolio website showcasing my projects, skills, and experience. Built with React and featuring smooth animations.",
-      image: "/portfolio_ss.png",
+      image: "/my-portfolio/portfolio_ss.png",
       technologies: ["React", "CSS3", "JavaScript", "Vite"],
       liveLink: "#",
       githubLink: "#",
@@ -33,7 +33,7 @@ export default function ProjectsAndContributions() {
       title: "GSSOC 2025 Contributor",
       organization: "GirlScript Summer of Code",
       duration: "2025",
-      image: "/GSSOC.jpg",
+      image: "/my-portfolio/GSSOC.jpg",
       description: "Contributing to open source projects and making meaningful contributions to the developer community"
     }
   ];

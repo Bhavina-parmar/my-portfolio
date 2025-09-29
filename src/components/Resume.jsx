@@ -8,7 +8,7 @@ export default function Resume() {
         <h2>Resume</h2>
         <p>Download my latest resume to learn more about my experience and skills.</p>
         <a
-          href="/resume (2).pdf"
+          href="/my-portfolio/resume (2).pdf"
           download
           className="resume-btn"
         >
